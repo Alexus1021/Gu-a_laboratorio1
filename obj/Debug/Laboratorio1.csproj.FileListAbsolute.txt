@@ -1,0 +1,8 @@
+D:\Alesus\Labs1\Laboratorio1\bin\Debug\Laboratorio1.exe.config
+D:\Alesus\Labs1\Laboratorio1\bin\Debug\Laboratorio1.exe
+D:\Alesus\Labs1\Laboratorio1\bin\Debug\Laboratorio1.pdb
+D:\Alesus\Labs1\Laboratorio1\obj\Debug\Laboratorio1.csproj.AssemblyReference.cache
+D:\Alesus\Labs1\Laboratorio1\obj\Debug\Laboratorio1.csproj.CoreCompileInputs.cache
+D:\Alesus\Labs1\Laboratorio1\obj\Debug\Laboratorio1.exe
+D:\Alesus\Labs1\Laboratorio1\obj\Debug\Laboratorio1.pdb
+D:\Alesus\Labs1\Laboratorio1\obj\Debug\Laboratorio1.exe.config

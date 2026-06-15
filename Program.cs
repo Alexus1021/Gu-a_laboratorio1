@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Laboratorio1
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hooola mundo");
+            Console.WriteLine("Somos el mejor grupo de la clase");
+            Console.WriteLine("Guía de laboratorio_1");
+        }
+    }
+}
